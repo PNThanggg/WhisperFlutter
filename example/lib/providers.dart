@@ -1,0 +1,12 @@
+import 'package:flutter_riverpod/flutter_riverpod.dart';
+import 'package:whisper_flutter/download_model.dart';
+
+final modelProvider = StateProvider.autoDispose((ref) => WhisperModel.base);
+
+final langProvider = StateProvider.autoDispose((ref) => 'id');
+
+final translateProvider = StateProvider((ref) => false);
+
+final withSegmentsProvider = StateProvider((ref) => false);
+
+final splitWordsProvider = StateProvider((ref) => false);
